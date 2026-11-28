@@ -1,5 +1,7 @@
 # Ödeme ve Fatura Mutabakatı
 
+[![Verify](https://github.com/olcayto-akbudak/payment-ledger-reconciliation/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/olcayto-akbudak/payment-ledger-reconciliation/actions/workflows/ci.yml)
+
 **Depo adı:** `payment-ledger-reconciliation` · Python 3.12+ · bağımsız çalışır · dış paket gerekmez.
 
 Belirsiz ödemeyi rastgele faturaya kapatmadan, ücret ve iade sonrası net tutarı izlemek.
@@ -61,3 +63,9 @@ Kendi hesabınıza taşırken `olcayto-akbudak` alanını değiştirin. Hesap bi
 ## Depo yerleşimi
 
 GitHub sürümü dosyaları depo kökünde tutar; `app.py` alan motorunu ve CLI girişini içerir. `test_core.py` doğrudan bu modülü test eder. Belgeler ve örnek veriler aynı kökte yer alır.
+
+## İlgili çalışmalar
+
+- [Satın alma–ödeme süreç madenciliği](https://github.com/olcayto-akbudak/p2p-surec-madenciligi)
+- [Fatura olay kaydı ve replay](https://github.com/olcayto-akbudak/invoice-event-replay)
+- [Süreç uygunluk analizi](https://github.com/olcayto-akbudak/process-conformance-miner)
